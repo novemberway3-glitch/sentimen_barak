@@ -9,3 +9,4 @@ torch==2.7.1
 transformers==4.53.3
 tweepy==4.16.0
 wordcloud==1.9.4
+gdown
